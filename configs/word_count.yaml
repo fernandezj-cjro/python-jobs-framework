@@ -1,0 +1,14 @@
+# Job: word_count (PySpark, local)
+name: word_count
+engine: pyspark
+entrypoint: apps/word_count.py
+
+spark:
+  app_name: word-count
+  master: local[2]
+  conf: {}
+
+params:
+  input: data/sample/text      # input: directory of .txt files (Spark "text" format)
+  output: word_counts          # warehouse table written by the job
+  show_top: 10                 # rows printed at the end of the run

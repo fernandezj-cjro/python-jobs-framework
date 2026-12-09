@@ -1,0 +1,9 @@
+# Job: sales_summary_polars (Polars, local)
+name: sales_summary_polars
+engine: polars
+entrypoint: apps/sales_summary_polars.py
+
+params:
+  input: data/sample/sales.csv # input: CSV file (or a warehouse table name)
+  output: sales_by_region      # warehouse table written by the job
+  mode: overwrite              # overwrite | error

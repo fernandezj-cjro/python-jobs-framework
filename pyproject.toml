@@ -1,0 +1,18 @@
+[project]
+name = "python-jobs-framework"
+version = "0.1.0"
+description = "Run PySpark, Polars and Pandas jobs locally with per-job configs, plus Streamlit apps over the warehouse tables."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

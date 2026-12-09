@@ -1,0 +1,10 @@
+pyspark>=4.0,<5
+polars>=1.0
+pandas>=2.2
+pyarrow>=17
+streamlit>=1.40
+pyyaml>=6.0
+
+# dev
+pytest>=8.0
+ruff>=0.6

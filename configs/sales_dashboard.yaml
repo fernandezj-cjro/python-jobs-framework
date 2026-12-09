@@ -1,0 +1,14 @@
+# Job: sales_dashboard (Streamlit app over the warehouse tables)
+name: sales_dashboard
+engine: streamlit
+entrypoint: apps/sales_dashboard.py
+
+streamlit:
+  server_port: 8501
+  headless: false              # false opens the browser automatically
+
+params:
+  tables:
+    sales: sales_by_region     # warehouse table written by the sales summary jobs
+    words: word_counts         # warehouse table written by the word_count job
+  words_top: 15                # rows shown in the word-count chart
